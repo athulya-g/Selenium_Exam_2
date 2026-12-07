@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-07T14:22:58 IST" name="Suite" finished-at="2026-12-07T14:23:04 IST" duration-ms="6355">
+    <groups>
+    </groups>
+    <test started-at="2026-12-07T14:22:58 IST" name="Test" finished-at="2026-12-07T14:23:04 IST" duration-ms="6355">
+      <class name="Test_Pckg.Login_Test">
+        <test-method is-config="true" signature="setup()[pri:0, instance:Test_Pckg.Login_Test@795cd85e]" started-at="2026-12-07T14:22:58 IST" name="setup" finished-at="2026-12-07T14:23:02 IST" duration-ms="3622" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="object_mthd()[pri:0, instance:Test_Pckg.Login_Test@795cd85e]" started-at="2026-12-07T14:23:02 IST" name="object_mthd" finished-at="2026-12-07T14:23:02 IST" duration-ms="34" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- object_mthd -->
+        <test-method signature="login_verify()[pri:1, instance:Test_Pckg.Login_Test@795cd85e]" started-at="2026-12-07T14:23:02 IST" name="login_verify" finished-at="2026-12-07T14:23:04 IST" duration-ms="1987" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login_verify -->
+        <test-method signature="login_sucess_verify()[pri:2, instance:Test_Pckg.Login_Test@795cd85e]" started-at="2026-12-07T14:23:04 IST" name="login_sucess_verify" finished-at="2026-12-07T14:23:04 IST" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login_sucess_verify -->
+        <test-method is-config="true" signature="object_mthd()[pri:0, instance:Test_Pckg.Login_Test@795cd85e]" started-at="2026-12-07T14:23:04 IST" name="object_mthd" finished-at="2026-12-07T14:23:04 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- object_mthd -->
+        <test-method signature="succ_verify()[pri:3, instance:Test_Pckg.Login_Test@795cd85e]" started-at="2026-12-07T14:23:04 IST" name="succ_verify" finished-at="2026-12-07T14:23:04 IST" duration-ms="147" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- succ_verify -->
+        <test-method is-config="true" signature="object_mthd()[pri:0, instance:Test_Pckg.Login_Test@795cd85e]" started-at="2026-12-07T14:23:04 IST" name="object_mthd" finished-at="2026-12-07T14:23:04 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- object_mthd -->
+        <test-method signature="logout_verify()[pri:4, instance:Test_Pckg.Login_Test@795cd85e]" started-at="2026-12-07T14:23:04 IST" name="logout_verify" finished-at="2026-12-07T14:23:04 IST" duration-ms="154" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout_verify -->
+        <test-method is-config="true" signature="object_mthd()[pri:0, instance:Test_Pckg.Login_Test@795cd85e]" started-at="2026-12-07T14:23:04 IST" name="object_mthd" finished-at="2026-12-07T14:23:04 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- object_mthd -->
+        <test-method is-config="true" signature="object_mthd()[pri:0, instance:Test_Pckg.Login_Test@795cd85e]" started-at="2026-12-07T14:23:04 IST" name="object_mthd" finished-at="2026-12-07T14:23:04 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- object_mthd -->
+        <test-method signature="invalid_login_verify()[pri:5, instance:Test_Pckg.Login_Test@795cd85e]" started-at="2026-12-07T14:23:04 IST" name="invalid_login_verify" finished-at="2026-12-07T14:23:04 IST" duration-ms="170" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalid_login_verify -->
+        <test-method signature="invalid_scrnshot()[pri:6, instance:Test_Pckg.Login_Test@795cd85e]" started-at="2026-12-07T14:23:04 IST" name="invalid_scrnshot" finished-at="2026-12-07T14:23:04 IST" duration-ms="126" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalid_scrnshot -->
+        <test-method is-config="true" signature="object_mthd()[pri:0, instance:Test_Pckg.Login_Test@795cd85e]" started-at="2026-12-07T14:23:04 IST" name="object_mthd" finished-at="2026-12-07T14:23:04 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- object_mthd -->
+      </class> <!-- Test_Pckg.Login_Test -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
